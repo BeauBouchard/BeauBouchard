@@ -1,6 +1,10 @@
-Hi there 👋
+Beau Bouchard
 
-I am Beau, I like to code things. 
+Senior Software Engineer Platform Engineering Open Source
+
+Software engineer with 12+ years of experience building distributed systems, developer tools, APIs, and cloud infrastructure.
+
+I maintain open-source projects, build tools for other developers, and contribute to projects across the JavaScript and broader software engineering ecosystems.
 
 ## 🏛️ Organizations I contributed to
 <p align="center">
